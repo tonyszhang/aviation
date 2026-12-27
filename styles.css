@@ -78,6 +78,7 @@ button { font: inherit; }
 .nav-icon { width: 18px; color: var(--lime); font-size: 20px; line-height: 1; text-align: center; }
 .quiz-icon { font-size: 17px; }
 .reference-icon { font-size: 17px; }
+.cloud-icon { font-size: 16px; }
 .sidebar-bottom { margin-top: auto; }
 
 .check-card {
@@ -115,8 +116,8 @@ h1 { margin: 0; font: 700 clamp(28px, 3.5vw, 39px)/1.2 var(--display); letter-sp
 .lesson-badge { display: flex; align-items: center; gap: 9px; padding: 9px 11px; border: 1px solid #e2e4da; border-radius: 3px; color: #7c8980; font: 8px/1.5 var(--mono); letter-spacing: .07em; }
 .badge-star { color: var(--orange); font-size: 19px; }
 
-.mode-tabs { display: flex; gap: 28px; border-bottom: 1px solid var(--line); }
-.mode-tab { position: relative; display: flex; gap: 8px; align-items: center; padding: 0 0 13px; border: 0; background: none; color: #8a9490; cursor: pointer; font-size: 12px; }
+.mode-tabs { display: flex; gap: 28px; overflow-x: auto; border-bottom: 1px solid var(--line); }
+.mode-tab { position: relative; display: flex; flex: 0 0 auto; gap: 8px; align-items: center; padding: 0 0 13px; border: 0; background: none; color: #8a9490; cursor: pointer; font-size: 12px; white-space: nowrap; }
 .mode-tab span { color: #b0b6ae; font: 9px var(--mono); }
 .mode-tab.is-active { color: var(--ink); font-weight: 600; }
 .mode-tab.is-active::after { position: absolute; right: 0; bottom: -1px; left: 0; height: 2px; background: var(--orange); content: ""; }
@@ -204,6 +205,17 @@ kbd { display: inline-grid; width: 17px; height: 17px; place-items: center; marg
 .reference-word { color: #35433d; font: 600 12px var(--display); }
 .reference-item:nth-child(4n + 1) .reference-letter { color: var(--orange); }
 .reference-panel-note { margin-top: 20px; }
+
+.cloud-reference { display: grid; gap: 12px; }
+.cloud-card { margin: 0; padding: 15px; border: 1px solid #e4e5de; border-radius: 4px; background: #fbfaf6; }
+.cloud-card figcaption { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin-bottom: 12px; }
+.cloud-card-title { color: #35433d; font: 600 14px var(--display); }
+.cloud-card-subtitle { color: #87908a; font-size: 10px; }
+.cloud-image-link { display: block; width: fit-content; margin: 0 0 10px auto; color: #697570; font-size: 10px; text-decoration-color: #bdc5b9; text-underline-offset: 3px; }
+.cloud-image-link span { color: var(--orange); }
+.cloud-image { display: block; max-width: 100%; max-height: min(75vh, 760px); margin: 0 auto; object-fit: contain; object-position: top center; background: #fff; }
+.cloud-types-image { width: 100%; }
+.cloud-cover-image { width: 100%; }
 
 .page-footer { display: flex; justify-content: space-between; gap: 16px; margin: 44px 0 0; padding: 15px 0 20px; border-top: 1px solid var(--line); color: #9ba39b; font: 8px var(--mono); letter-spacing: .08em; }
 .footer-sun { color: var(--orange); font-size: 12px; vertical-align: -1px; }

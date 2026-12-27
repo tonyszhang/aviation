@@ -8,18 +8,26 @@ const alphabet = [
   ["Y", "Yankee"], ["Z", "Zulu"]
 ];
 
-const modes = ["learn", "quiz", "reference"];
+const modes = ["learn", "quiz", "reference", "cloud"];
 const navItems = document.querySelectorAll(".nav-item");
 const tabs = document.querySelectorAll(".mode-tab");
 const panels = {
   learn: document.querySelector("#learn-panel"),
   quiz: document.querySelector("#quiz-panel"),
-  reference: document.querySelector("#reference-panel")
+  reference: document.querySelector("#reference-panel"),
+  cloud: document.querySelector("#cloud-panel")
 };
 const titles = {
   learn: ["The NATO phonetic alphabet", "Clear skies start with clear communication. Let’s get these call signs down."],
   quiz: ["NATO alphabet quick quiz", "A few quick questions to help the NATO phonetic alphabet stick. You’ve got this."],
-  reference: ["NATO alphabet A–Z reference", "The whole NATO phonetic alphabet, ready when you need a quick refresher."]
+  reference: ["NATO alphabet A–Z reference", "The whole NATO phonetic alphabet, ready when you need a quick refresher."],
+  cloud: ["Cloud knowledge", "A quick visual reference for cloud types and reported sky cover."]
+};
+const pageLabels = {
+  learn: ["NATO PHONETIC ALPHABET", "COMMUNICATIONS · 01"],
+  quiz: ["NATO PHONETIC ALPHABET", "COMMUNICATIONS · 01"],
+  reference: ["NATO PHONETIC ALPHABET", "COMMUNICATIONS · 01"],
+  cloud: ["CLOUD KNOWLEDGE", "WEATHER · 02"]
 };
 
 let mode = "learn";
@@ -45,6 +53,8 @@ function setMode(nextMode) {
     tab.setAttribute("aria-selected", String(active));
   }
   for (const [name, panel] of Object.entries(panels)) panel.hidden = name !== mode;
+  document.querySelector("#breadcrumb-current").textContent = pageLabels[mode][0];
+  document.querySelector("#page-topic").textContent = pageLabels[mode][1];
   document.querySelector("#page-title").textContent = titles[mode][0];
   document.querySelector("#page-description").textContent = titles[mode][1];
 }
