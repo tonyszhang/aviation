@@ -54,8 +54,9 @@ button { font: inherit; }
 .brand-name { font: 800 25px/1 var(--display); letter-spacing: -1.5px; }
 .brand-period, .card-watermark span { color: var(--lime); }
 .nav-label, .sidebar-footer, .check-caption { font: 10px var(--mono); letter-spacing: .11em; }
-.nav-label { padding: 0 12px; margin-bottom: 13px; color: #77848b; }
-.mode-nav { display: grid; gap: 5px; }
+.nav-label { padding: 0 12px; margin: 0 0 8px; color: #77848b; }
+.mode-nav { display: grid; gap: 20px; }
+.nav-section { display: grid; gap: 5px; }
 
 .nav-item {
   display: flex;

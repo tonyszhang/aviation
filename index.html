@@ -15,35 +15,35 @@
   <body>
     <div class="app-shell">
       <aside class="sidebar" aria-label="Main navigation">
-        <a class="brand" href="#" aria-label="Pattern home">
+        <a class="brand" href="#" aria-label="Fly home">
           <span class="brand-mark" aria-hidden="true">
             <svg viewBox="0 0 40 40" fill="none"><path d="M4 23.5 36 10 22.5 36l-3-10-9.5-2.5Z" fill="currentColor"/><path d="m19.5 26 7.5-8" stroke="#101c25" stroke-width="2"/></svg>
           </span>
-          <span class="brand-name">pattern<span class="brand-period">.</span></span>
+          <span class="brand-name">fly<span class="brand-period">.</span></span>
         </a>
 
-        <div class="nav-label">STUDY DECK</div>
-        <nav class="mode-nav" aria-label="Study modes">
-          <button class="nav-item is-active" data-mode="learn" aria-current="page">
-            <span class="nav-icon" aria-hidden="true">◫</span> Flashcards
-          </button>
-          <button class="nav-item" data-mode="quiz">
-            <span class="nav-icon quiz-icon" aria-hidden="true">✓</span> Quick quiz
-          </button>
-          <button class="nav-item" data-mode="reference">
-            <span class="nav-icon reference-icon" aria-hidden="true">▦</span> A–Z reference
-          </button>
-          <button class="nav-item" data-mode="cloud">
-            <span class="nav-icon cloud-icon" aria-hidden="true">☁</span> Cloud knowledge
-          </button>
+        <nav class="mode-nav" aria-label="Study sections">
+          <section class="nav-section" aria-labelledby="communications-nav-label">
+            <h2 class="nav-label" id="communications-nav-label">Communications</h2>
+            <button class="nav-item is-active" data-mode="learn" aria-current="page">
+              <span class="nav-icon" aria-hidden="true">◫</span> Flashcards
+            </button>
+            <button class="nav-item" data-mode="quiz">
+              <span class="nav-icon quiz-icon" aria-hidden="true">✓</span> Quick quiz
+            </button>
+            <button class="nav-item" data-mode="reference">
+              <span class="nav-icon reference-icon" aria-hidden="true">▦</span> A–Z reference
+            </button>
+          </section>
+          <section class="nav-section" aria-labelledby="meteorology-nav-label">
+            <h2 class="nav-label" id="meteorology-nav-label">Meteorology</h2>
+            <button class="nav-item" data-mode="cloud">
+              <span class="nav-icon cloud-icon" aria-hidden="true">☁</span> Cloud knowledge
+            </button>
+          </section>
         </nav>
 
         <div class="sidebar-bottom">
-          <div class="check-card">
-            <span class="check-icon" aria-hidden="true">✳</span>
-            <p>A little practice<br>goes a long way.</p>
-            <span class="check-caption">YOUR POCKET STUDY DECK</span>
-          </div>
           <div class="sidebar-footer"><span class="status-dot"></span> READY FOR REVIEW</div>
         </div>
       </aside>
