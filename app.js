@@ -17,9 +17,9 @@ const panels = {
   reference: document.querySelector("#reference-panel")
 };
 const titles = {
-  learn: ["The phonetic alphabet", "Clear skies start with clear communication. Let’s get these call signs down."],
-  quiz: ["Quick quiz", "A few quick questions to help the alphabet stick. You’ve got this."],
-  reference: ["A–Z reference", "The whole alphabet, ready when you need a quick refresher."]
+  learn: ["The NATO phonetic alphabet", "Clear skies start with clear communication. Let’s get these call signs down."],
+  quiz: ["NATO alphabet quick quiz", "A few quick questions to help the NATO phonetic alphabet stick. You’ve got this."],
+  reference: ["NATO alphabet A–Z reference", "The whole NATO phonetic alphabet, ready when you need a quick refresher."]
 };
 
 let mode = "learn";
