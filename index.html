@@ -28,12 +28,6 @@
             <button class="nav-item is-active" data-mode="learn" aria-current="page">
               <span class="nav-icon" aria-hidden="true">◫</span> Flashcards
             </button>
-            <button class="nav-item" data-mode="quiz">
-              <span class="nav-icon quiz-icon" aria-hidden="true">✓</span> Quick quiz
-            </button>
-            <button class="nav-item" data-mode="reference">
-              <span class="nav-icon reference-icon" aria-hidden="true">▦</span> A–Z reference
-            </button>
           </section>
           <section class="nav-section" aria-labelledby="meteorology-nav-label">
             <h2 class="nav-label" id="meteorology-nav-label">Meteorology</h2>
@@ -41,11 +35,26 @@
               <span class="nav-icon cloud-icon" aria-hidden="true">☁</span> Cloud knowledge
             </button>
           </section>
+          <section class="nav-section" aria-labelledby="pilot-currency-nav-label">
+            <h2 class="nav-label" id="pilot-currency-nav-label">Pilot Currency</h2>
+            <button class="nav-item" data-mode="medical">
+              <span class="nav-icon medical-icon" aria-hidden="true">✚</span> Medical requirements
+            </button>
+            <button class="nav-item" data-mode="currency">
+              <span class="nav-icon currency-icon" aria-hidden="true">◷</span> Currency requirements
+            </button>
+          </section>
+          <section class="nav-section" aria-labelledby="preflight-pulse-nav-label">
+            <h2 class="nav-label" id="preflight-pulse-nav-label">PreFlight Pulse</h2>
+            <button class="nav-item" data-mode="imsafe">
+              <span class="nav-icon imsafe-icon" aria-hidden="true">◎</span> IMSAFE self-check
+            </button>
+            <button class="nav-item" data-mode="drills">
+              <span class="nav-icon drills-icon" aria-hidden="true">↻</span> Cold-Start drills
+            </button>
+          </section>
         </nav>
 
-        <div class="sidebar-bottom">
-          <div class="sidebar-footer"><span class="status-dot"></span> READY FOR REVIEW</div>
-        </div>
       </aside>
 
       <main class="main-content">
@@ -69,9 +78,11 @@
 
           <div class="mode-tabs" role="tablist" aria-label="Study activity">
             <button class="mode-tab is-active" data-mode="learn" role="tab" aria-selected="true">Learn <span>01</span></button>
-            <button class="mode-tab" data-mode="quiz" role="tab" aria-selected="false">Quick quiz <span>02</span></button>
-            <button class="mode-tab" data-mode="reference" role="tab" aria-selected="false">Reference <span>03</span></button>
-            <button class="mode-tab" data-mode="cloud" role="tab" aria-selected="false">Cloud knowledge <span>04</span></button>
+            <button class="mode-tab" data-mode="cloud" role="tab" aria-selected="false">Cloud knowledge <span>02</span></button>
+            <button class="mode-tab" data-mode="medical" role="tab" aria-selected="false">Medical <span>03</span></button>
+            <button class="mode-tab" data-mode="currency" role="tab" aria-selected="false">Currency <span>04</span></button>
+            <button class="mode-tab" data-mode="imsafe" role="tab" aria-selected="false">IMSAFE <span>05</span></button>
+            <button class="mode-tab" data-mode="drills" role="tab" aria-selected="false">Cold-Start <span>06</span></button>
           </div>
 
           <section id="learn-panel" class="mode-panel" aria-label="Flashcards">
@@ -101,33 +112,6 @@
             <p class="study-note"><span class="note-icon" aria-hidden="true">i</span> The NATO phonetic alphabet is used in aviation radio communications to spell clearly.</p>
           </section>
 
-          <section id="quiz-panel" class="mode-panel" aria-label="Quick quiz" hidden>
-            <div class="section-meta">
-              <span><span class="live-dot"></span> QUICK QUIZ</span>
-              <span id="quiz-score">SCORE &nbsp; 0 / 0</span>
-            </div>
-            <div class="quiz-card">
-              <div class="quiz-progress"><span id="quiz-progress-fill"></span></div>
-              <p class="quiz-kicker" id="quiz-kicker">QUESTION 01</p>
-              <h2 class="quiz-question" id="quiz-question">Which word represents the letter A?</h2>
-              <div class="answer-options" id="answer-options"></div>
-              <div class="quiz-feedback" id="quiz-feedback" aria-live="polite"></div>
-            </div>
-            <div class="quiz-footer">
-              <span class="quiz-tip">Take your time. Accuracy first, then speed.</span>
-              <button class="button button-primary" id="next-question" disabled>Next question <span class="button-arrow" aria-hidden="true">→</span></button>
-            </div>
-          </section>
-
-          <section id="reference-panel" class="mode-panel" aria-label="Alphabet reference" hidden>
-            <div class="section-meta">
-              <span><span class="live-dot"></span> FULL ALPHABET</span>
-              <span>26 LETTERS <span class="count-divider">/</span> A TO Z</span>
-            </div>
-            <div class="reference-grid" id="reference-grid"></div>
-            <p class="study-note"><span class="note-icon" aria-hidden="true">i</span> NATO phonetic alphabet spellings used in aviation radio communications.</p>
-          </section>
-
           <section id="cloud-panel" class="mode-panel" aria-label="Cloud knowledge" hidden>
             <div class="section-meta">
               <span><span class="live-dot"></span> WEATHER REFERENCE</span>
@@ -150,6 +134,189 @@
                 <a class="cloud-image-link" href="static/cloud-cover-table.png" target="_blank" rel="noreferrer">Open full-size image <span aria-hidden="true">↗</span></a>
                 <img class="cloud-image cloud-cover-image" src="static/cloud-cover-table.png" alt="Sky cover table showing oktas, symbols, names, abbreviations, and tenths of sky covered" loading="lazy">
               </figure>
+            </div>
+          </section>
+
+          <section id="medical-panel" class="mode-panel" aria-label="Pilot medical requirements" hidden>
+            <div class="section-meta">
+              <span><span class="live-dot"></span> PILOT CURRENCY</span>
+              <span>MEDICAL CERTIFICATE</span>
+            </div>
+            <div class="guidance-notice">
+              <strong>Reference only — not medical clearance.</strong>
+              Confirm your privileges and certificate status with Transport Canada. This page does not assess an individual’s medical fitness.
+            </div>
+            <div class="guidance-grid">
+              <article class="guidance-card">
+                <span class="guide-tag">01 / CERTIFICATE</span>
+                <h2>Confirm the required category</h2>
+                <p>Before exercising flight-crew privileges, confirm you hold the required valid medical certificate, unless a specific regulatory exception applies. The required category depends on your licence or permit and the privileges you plan to use.</p>
+              </article>
+              <article class="guidance-card">
+                <span class="guide-tag">02 / VALIDITY</span>
+                <h2>Check your own validity period</h2>
+                <p>Medical validity periods depend on the applicable category and age, and certificate conditions may apply. Check your Aviation Document Booklet and the current medical standards; do not rely on a remembered expiry interval.</p>
+              </article>
+              <article class="guidance-card">
+                <span class="guide-tag">03 / RENEWAL</span>
+                <h2>Plan ahead and verify status</h2>
+                <p>Use a Transport Canada Civil Aviation Medical Examiner (CAME) and follow Transport Canada’s instructions. Booking an examination or submitting paperwork does not by itself confirm that a certificate remains valid or that an extension applies.</p>
+              </article>
+              <article class="guidance-card">
+                <span class="guide-tag">04 / CHANGES</span>
+                <h2>Ask about health or medication changes</h2>
+                <p>For individual questions about a condition, treatment, or medication, contact your CAME or Transport Canada Civil Aviation Medicine. This study page cannot determine fitness to fly.</p>
+              </article>
+            </div>
+            <div class="official-sources">
+              <h2>Official Transport Canada sources</h2>
+              <a href="https://tc.canada.ca/en/aviation/medical-fitness-aviation" target="_blank" rel="noreferrer">Medical fitness for aviation <span aria-hidden="true">↗</span></a>
+              <a href="https://tc.canada.ca/en/aviation/reference-centre/canadian-aviation-regulations-cars/cars-standard-424-medical-requirements" target="_blank" rel="noreferrer">CAR Standard 424 — Medical requirements <span aria-hidden="true">↗</span></a>
+              <a href="https://laws-lois.justice.gc.ca/eng/regulations/SOR-96-433/FullText.html" target="_blank" rel="noreferrer">Canadian Aviation Regulations — Part IV, Subpart 4 <span aria-hidden="true">↗</span></a>
+            </div>
+          </section>
+
+          <section id="currency-panel" class="mode-panel" aria-label="Pilot currency requirements" hidden>
+            <div class="section-meta">
+              <span><span class="live-dot"></span> PILOT CURRENCY</span>
+              <span>RECENCY CHECK</span>
+            </div>
+            <div class="guidance-notice">
+              <strong>Check each requirement separately.</strong>
+              Recency depends on your licence, ratings, aircraft, and planned operation. This summary is not a legal determination or dispatch authorization.
+            </div>
+            <div class="guidance-grid">
+              <article class="guidance-card">
+                <span class="guide-tag">01 / FIVE-YEAR RECENCY</span>
+                <h2>Review the five-year requirement</h2>
+                <p>CAR 401.05 sets a five-year recency requirement for exercising flight-crew privileges. Confirm the current qualifying activities and records that apply to your licence or permit.</p>
+              </article>
+              <article class="guidance-card">
+                <span class="guide-tag">02 / 24-MONTH RECENCY</span>
+                <h2>Review the 24-month requirement</h2>
+                <p>There is also a separate 24-month recency requirement. Check the current regulation for the accepted ways to meet it; meeting one interval does not automatically satisfy the other.</p>
+              </article>
+              <article class="guidance-card">
+                <span class="guide-tag">03 / PASSENGERS</span>
+                <h2>Check passenger-carrying recency</h2>
+                <p>Carrying passengers has additional recent takeoff-and-landing requirements under CAR 401.05. Verify the applicable aircraft category, class or type, and any night-flight conditions before carrying passengers.</p>
+              </article>
+              <article class="guidance-card">
+                <span class="guide-tag">04 / RATINGS &amp; OPERATIONS</span>
+                <h2>Check the privileges you will use</h2>
+                <p>Instrument privileges, instructor duties, aircraft ratings, operator training, and other specialized operations can have additional requirements. Confirm each one independently and keep your records current.</p>
+              </article>
+            </div>
+            <div class="official-sources">
+              <h2>Official Transport Canada sources</h2>
+              <a href="https://tc.canada.ca/en/aviation/licensing-pilots-personnel/flight-crew-licences-permits-ratings/recency-requirements" target="_blank" rel="noreferrer">Flight crew licence recency requirements <span aria-hidden="true">↗</span></a>
+              <a href="https://laws-lois.justice.gc.ca/eng/regulations/SOR-96-433/section-401.05.html" target="_blank" rel="noreferrer">Canadian Aviation Regulations, section 401.05 <span aria-hidden="true">↗</span></a>
+            </div>
+          </section>
+
+          <section id="imsafe-panel" class="mode-panel" aria-label="IMSAFE self-check" hidden>
+            <div class="section-meta">
+              <span><span class="live-dot"></span> PREFLIGHT PULSE</span>
+              <span>SELF-REPORTED · NO BIOMETRICS</span>
+            </div>
+            <div class="guidance-notice">
+              <strong>A reflection aid, not a fitness-to-fly test.</strong>
+              This check collects no biometric readings, saves no answers, and cannot clear you to fly. A concern means pause and resolve it through appropriate medical or operational guidance.
+            </div>
+            <form id="imsafe-form" class="imsafe-form">
+              <fieldset class="imsafe-item">
+                <legend><span class="imsafe-letter">I</span> Illness</legend>
+                <p>Am I ill, symptomatic, or still recovering?</p>
+                <div class="imsafe-choices">
+                  <label><input type="radio" name="illness" value="clear" required> No concern</label>
+                  <label><input type="radio" name="illness" value="concern"> I have a concern</label>
+                </div>
+              </fieldset>
+              <fieldset class="imsafe-item">
+                <legend><span class="imsafe-letter">M</span> Medication</legend>
+                <p>Could a medication, supplement, or recent change affect me?</p>
+                <div class="imsafe-choices">
+                  <label><input type="radio" name="medication" value="clear" required> No concern</label>
+                  <label><input type="radio" name="medication" value="concern"> I have a concern</label>
+                </div>
+              </fieldset>
+              <fieldset class="imsafe-item">
+                <legend><span class="imsafe-letter">S</span> Stress</legend>
+                <p>Could stress interfere with my attention or decision-making today?</p>
+                <div class="imsafe-choices">
+                  <label><input type="radio" name="stress" value="clear" required> No concern</label>
+                  <label><input type="radio" name="stress" value="concern"> I have a concern</label>
+                </div>
+              </fieldset>
+              <fieldset class="imsafe-item">
+                <legend><span class="imsafe-letter">A</span> Alcohol</legend>
+                <p>Have I consumed alcohol or another impairing substance, or might I still be affected?</p>
+                <div class="imsafe-choices">
+                  <label><input type="radio" name="alcohol" value="clear" required> No concern</label>
+                  <label><input type="radio" name="alcohol" value="concern"> I have a concern</label>
+                </div>
+              </fieldset>
+              <fieldset class="imsafe-item">
+                <legend><span class="imsafe-letter">F</span> Fatigue</legend>
+                <p>Am I rested, alert, and able to manage the planned flight?</p>
+                <div class="imsafe-choices">
+                  <label><input type="radio" name="fatigue" value="clear" required> No concern</label>
+                  <label><input type="radio" name="fatigue" value="concern"> I have a concern</label>
+                </div>
+              </fieldset>
+              <fieldset class="imsafe-item">
+                <legend><span class="imsafe-letter">E</span> Emotion / Eating</legend>
+                <p>Am I emotionally ready and adequately nourished and hydrated?</p>
+                <div class="imsafe-choices">
+                  <label><input type="radio" name="emotion" value="clear" required> No concern</label>
+                  <label><input type="radio" name="emotion" value="concern"> I have a concern</label>
+                </div>
+              </fieldset>
+              <div class="imsafe-controls">
+                <button class="button button-primary" id="imsafe-submit" type="submit" disabled>Review my self-check <span class="button-arrow" aria-hidden="true">→</span></button>
+                <button class="button button-quiet" type="reset">Clear answers</button>
+              </div>
+              <p class="imsafe-result" id="imsafe-result" aria-live="polite" hidden></p>
+            </form>
+          </section>
+
+          <section id="drills-panel" class="mode-panel" aria-label="Cold-Start emergency recall drills" hidden>
+            <div class="guidance-notice drill-safety-note">
+              <strong>Recall prompts only — no generic emergency procedures.</strong>
+              Use your aircraft’s current approved AFM/POH/QRH checklist to verify every response. This exercise is not a substitute for aircraft-specific training.
+            </div>
+            <div id="drill-session">
+              <div class="section-meta">
+                <span><span class="live-dot"></span> COLD-START DRILL</span>
+                <span id="drill-count">SCENARIO 01 / 06</span>
+              </div>
+              <div class="drill-card">
+                <p class="drill-kicker">START FROM MEMORY</p>
+                <h2 id="drill-scenario">Engine problem during the takeoff roll</h2>
+                <label for="drill-response">Without opening the checklist, state or jot down the actions and callouts for your aircraft.</label>
+                <textarea id="drill-response" rows="5" autocomplete="off" placeholder="Recall from memory…"></textarea>
+                <p class="drill-privacy">Your notes stay in this page and are not saved.</p>
+              </div>
+              <div class="drill-controls">
+                <button class="button button-primary" id="show-drill-review">Compare with checklist <span class="button-arrow" aria-hidden="true">↗</span></button>
+                <button class="button button-quiet" id="next-drill" disabled>Next scenario <span aria-hidden="true">→</span></button>
+              </div>
+              <div class="drill-review" id="drill-review" hidden>
+                <h3>Check your recall against the approved checklist</h3>
+                <p>Use the current checklist for the exact aircraft and configuration. Compare the sequence, memory items, limitations, and callouts; ask an instructor or check pilot about anything uncertain.</p>
+                <div class="drill-assessment" id="drill-assessment">
+                  <span>How did your unaided recall compare?</span>
+                  <button class="button button-quiet" type="button" data-drill-result="recalled">Recalled key items</button>
+                  <button class="button button-quiet" type="button" data-drill-result="review">Needs review</button>
+                </div>
+                <p class="drill-marked" id="drill-marked" aria-live="polite" hidden></p>
+              </div>
+            </div>
+            <div class="drill-complete" id="drill-complete" hidden>
+              <p class="eyebrow"><span class="eyebrow-line"></span> ROUND COMPLETE</p>
+              <h2>Nice work. Review what needs practice.</h2>
+              <p id="drill-summary"></p>
+              <button class="button button-primary" id="restart-drills">Start another round <span class="button-arrow" aria-hidden="true">↻</span></button>
             </div>
           </section>
         </section>
